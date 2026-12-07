@@ -450,6 +450,9 @@ packages = ["numpy", "pandas", "requests", "scipy"]
 [skills.primekg]
 packages = ["pandas"]
 
+[skills.mitocarta-mitomap]
+packages = ["pandas", "xlrd"]
+
 # --- genomics and sequence analysis ---------------------------------------
 
 [skills.genomic-coordinates]
